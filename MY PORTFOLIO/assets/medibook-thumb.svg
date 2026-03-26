@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">MediBook Thumbnail</title>
+  <desc id="desc">Gradient card illustration for MediBook project</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#082f49"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="chip2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="28" fill="url(#bg2)"/>
+  <circle cx="1020" cy="90" r="150" fill="#34d399" opacity="0.22"/>
+  <circle cx="120" cy="620" r="230" fill="#22d3ee" opacity="0.22"/>
+  <rect x="90" y="100" width="1020" height="500" rx="20" fill="#ffffff" opacity="0.1"/>
+  <rect x="130" y="160" width="360" height="44" rx="22" fill="url(#chip2)"/>
+  <text x="130" y="285" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700">MediBook</text>
+  <text x="130" y="350" fill="#bae6fd" font-family="Segoe UI, Arial, sans-serif" font-size="30">Hospital appointment platform</text>
+  <g transform="translate(130 430)">
+    <rect width="210" height="54" rx="27" fill="#34d399"/>
+    <text x="34" y="36" fill="#052e16" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">MySQL</text>
+  </g>
+  <g transform="translate(360 430)">
+    <rect width="220" height="54" rx="27" fill="#22d3ee"/>
+    <text x="34" y="36" fill="#083344" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Flask</text>
+  </g>
+</svg>

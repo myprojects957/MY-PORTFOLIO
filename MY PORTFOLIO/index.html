@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ganesh Mane | Full Stack Developer Portfolio</title>
+  <meta name="description" content="Premium portfolio of Ganesh Mane, Full Stack Developer and Computer Engineering Student." />
+
+  <script>
+    document.documentElement.classList.add("js");
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind = window.tailwind || {};
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              400: "#2dd4bf",
+              500: "#14b8a6",
+              600: "#0d9488"
+            }
+          },
+          fontFamily: {
+            heading: ["Sora", "sans-serif"],
+            body: ["Outfit", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="font-body bg-slate-950 text-slate-100 transition-colors duration-300">
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <div id="preloader" class="preloader" aria-live="polite" aria-label="Loading portfolio">
+    <div class="preloader-inner">
+      <div class="loader-ring"></div>
+      <p class="loader-text">Launching Portfolio</p>
+    </div>
+  </div>
+
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <header class="sticky top-0 z-50 border-b border-slate-800/70 backdrop-blur bg-slate-900/70">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+      <a href="#home" class="font-heading font-bold text-lg tracking-tight">Ganesh Mane</a>
+
+      <div class="hidden md:flex items-center gap-7 font-semibold text-sm">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#resume">Resume</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button id="menu-btn" class="menu-btn md:hidden" aria-label="Open mobile menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div id="mobile-menu" class="mobile-menu md:hidden" hidden>
+      <a class="mobile-link" href="#about">About</a>
+      <a class="mobile-link" href="#skills">Skills</a>
+      <a class="mobile-link" href="#projects">Projects</a>
+      <a class="mobile-link" href="#resume">Resume</a>
+      <a class="mobile-link" href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 section-anchor hero-wrap">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div id="particles" class="particles" aria-hidden="true"></div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center relative z-10">
+        <div class="reveal text-center lg:text-left flex flex-col items-center lg:items-start">
+          <p class="eyebrow">Full Stack Developer | Computer Engineering Student</p>
+          <div class="hero-intro mt-4 flex flex-col lg:flex-row items-center lg:items-center gap-5 lg:gap-6 justify-center lg:justify-start">
+            <div class="profile-ring profile-pop">
+              <img
+                src="assets/profile.jpg"
+                alt="Ganesh Mane profile"
+                class="hero-profile-img w-32 h-32 sm:w-40 sm:h-40 rounded-full object-cover shadow-lg"
+                loading="eager"
+                onerror="this.onerror=null;this.src='assets/ganesh-profile.svg';"
+              />
+            </div>
+            <h1 class="font-heading text-5xl sm:text-6xl lg:text-7xl font-extrabold leading-tight text-center">
+              Ganesh
+              <span class="gradient-text block">Mane</span>
+            </h1>
+          </div>
+          <p class="mt-5 text-lg sm:text-xl text-slate-200">
+            I am a <span id="dynamic-role" class="dynamic-role">Full Stack Developer</span>
+          </p>
+          <p class="mt-4 max-w-xl mx-auto text-slate-300">
+            I build practical products with robust backend systems, clean interfaces, and problem-first engineering for real-world impact.
+          </p>
+
+          <div class="mt-8 flex flex-wrap gap-3 justify-center lg:justify-start">
+            <a class="btn-primary" href="#projects">View Projects</a>
+            <a class="btn-secondary" href="assets/resume.pdf" download>Download Resume</a>
+          </div>
+
+          <div class="hero-metrics mt-8 mx-auto lg:mx-0">
+            <div class="metric-card reveal delay-1"><strong>2+</strong><span>Featured Projects</span></div>
+            <div class="metric-card reveal delay-2"><strong>10+</strong><span>Core Skills</span></div>
+            <div class="metric-card reveal"><strong>100%</strong><span>Learning Focus</span></div>
+          </div>
+        </div>
+
+        <div class="reveal delay-1 hero-visual-wrap">
+          <div class="hero-blob" aria-hidden="true"></div>
+          <article class="code-visual-card">
+            <div class="code-topbar">
+              <span></span><span></span><span></span>
+            </div>
+            <pre class="text-sm text-gray-300 font-mono leading-relaxed">
+<span class="text-purple-400">const</span> <span class="text-cyan-300 font-semibold">developer</span> = {
+  name: <span class="text-green-400">"Ganesh Mane"</span>,
+  role: <span class="text-green-400">"Full Stack Developer"</span>,
+  stack: [
+    <span class="text-green-400">"Python"</span>, <span class="text-green-400">"Java"</span>, <span class="text-green-400">"JavaScript"</span>,
+    <span class="text-green-400">"HTML"</span>, <span class="text-green-400">"Tailwind CSS"</span>,
+    <span class="text-green-400">"Flask"</span>, <span class="text-green-400">"Supabase"</span>,
+    <span class="text-green-400">"MySQL"</span>, <span class="text-green-400">"SQLite"</span>,
+    <span class="text-green-400">"Git"</span>, <span class="text-green-400">"GitHub"</span>
+  ],
+  focus: <span class="text-green-400">"Building scalable web apps & AI-powered solutions."</span>
+};
+</pre>
+          </article>
+
+          <div class="tech-ticker-wrap">
+            <div class="tech-ticker" id="techTicker">
+              <div class="tech-item">Python</div>
+              <div class="tech-item">Java</div>
+              <div class="tech-item">JavaScript</div>
+              <div class="tech-item">HTML</div>
+              <div class="tech-item">Tailwind CSS</div>
+              <div class="tech-item">Flask</div>
+              <div class="tech-item">Supabase</div>
+              <div class="tech-item">MySQL</div>
+              <div class="tech-item">SQLite</div>
+              <div class="tech-item">Git</div>
+              <div class="tech-item">GitHub</div>
+              <!-- Duplicated for seamless loop -->
+              <div class="tech-item">Python</div>
+              <div class="tech-item">Java</div>
+              <div class="tech-item">JavaScript</div>
+              <div class="tech-item">HTML</div>
+              <div class="tech-item">Tailwind CSS</div>
+              <div class="tech-item">Flask</div>
+              <div class="tech-item">Supabase</div>
+              <div class="tech-item">MySQL</div>
+              <div class="tech-item">SQLite</div>
+              <div class="tech-item">Git</div>
+              <div class="tech-item">GitHub</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 section-anchor">
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="md:col-span-2 glass-card p-7 reveal">
+          <div class="about-media">
+            <h2 class="section-title">About</h2>
+            <p class="mt-4 text-slate-300 leading-relaxed">
+              I am a Computer Engineering student and Full Stack Developer who enjoys turning ideas into scalable, user-focused web applications. My approach combines clean architecture, practical design, and continuous learning to deliver products that are efficient and impactful.
+            </p>
+          </div>
+        </div>
+        <div class="glass-card p-7 reveal delay-1">
+          <h3 class="font-heading text-xl font-bold">Strengths</h3>
+          <ul class="mt-4 space-y-2 text-slate-300">
+            <li>- End-to-end development</li>
+            <li>- AI-driven product thinking</li>
+            <li>- Fast debugging and iteration</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 section-anchor">
+      <h2 class="section-title reveal">Skills</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-5">
+        <article class="skill-card reveal">
+          <div class="skill-head"><img src="assets/icons/code.svg" alt="Programming icon" class="skill-icon" /><h3>Programming</h3></div>
+          <p class="skill-list">Python, Java, C++</p>
+          <div class="skill-bar"><span style="width: 88%"></span></div>
+        </article>
+        <article class="skill-card reveal delay-1">
+          <div class="skill-head"><img src="assets/icons/web.svg" alt="Web icon" class="skill-icon" /><h3>Web</h3></div>
+          <p class="skill-list">HTML, CSS, JavaScript</p>
+          <div class="skill-bar"><span style="width: 90%"></span></div>
+        </article>
+        <article class="skill-card reveal delay-2">
+          <div class="skill-head"><img src="assets/icons/tools.svg" alt="Tools icon" class="skill-icon" /><h3>Tools</h3></div>
+          <p class="skill-list">Flask, MySQL, Git, GitHub</p>
+          <div class="skill-bar"><span style="width: 85%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 section-anchor">
+      <div class="flex items-end justify-between gap-4 flex-wrap">
+        <h2 class="section-title reveal">Projects</h2>
+        <p class="text-slate-300 reveal">Most important work that demonstrates product execution.</p>
+      </div>
+
+      <div class="mt-8 grid lg:grid-cols-2 gap-6">
+        <article class="project-card reveal featured">
+          <p class="featured-badge">Featured Project</p>
+          <img src="assets/emotionpix-thumb.svg" alt="Emotionpix preview image" class="project-thumb" loading="lazy" />
+          <h3 class="font-heading text-2xl font-bold">Emotionpix</h3>
+          <p class="mt-3 text-slate-300">AI-powered facial emotion detection system that recommends movies based on detected mood for personalized discovery.</p>
+          <div class="badge-row mt-4">
+            <span>Python</span><span>Flask</span><span>OpenCV</span><span>FER</span><span>SQLite</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="https://emotionpix.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn-primary small">Live Demo</a>
+            <a href="https://github.com/myprojects957/Emotion-Pix" target="_blank" rel="noopener noreferrer" class="btn-secondary small">GitHub</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal delay-1">
+          <img src="assets/medibook-thumb.svg" alt="MediBook preview image" class="project-thumb" loading="lazy" />
+          <h3 class="font-heading text-2xl font-bold">MediBook</h3>
+          <p class="mt-3 text-slate-300">Full-stack hospital appointment management system with booking workflows, payment handling, and notification support.</p>
+          <div class="badge-row mt-4">
+            <span>Python</span><span>Flask</span><span>MySQL</span><span>Supabase</span><span>Stripe</span><span>Twilio</span>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="https://hospitaldb-5.onrender.com" target="_blank" rel="noopener noreferrer" class="btn-primary small">Live Demo</a>
+            <a href="https://github.com/myprojects957/MediBook" target="_blank" rel="noopener noreferrer" class="btn-secondary small">GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="resume" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 section-anchor">
+      <div class="glass-card reveal p-8 sm:p-10 resume-grid">
+        <div>
+          <h2 class="section-title">Resume</h2>
+          <p class="mt-3 text-slate-300">Download my resume and review key strengths that match internships and placement roles.</p>
+          <a class="btn-primary mt-6 inline-flex" href="assets/resume.pdf" download>Download Resume</a>
+        </div>
+        <ul class="resume-highlights">
+          <li>Full-stack development with Flask + MySQL</li>
+          <li>AI-enabled project implementation</li>
+          <li>Strong fundamentals in DSA and OOP</li>
+          <li>Version control and team workflow with Git</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-24 section-anchor">
+      <h2 class="section-title reveal">Contact</h2>
+      <div class="mt-7 grid md:grid-cols-3 gap-4">
+        <a class="contact-tile reveal" href="mailto:ganeshashokmane95@gmail.com">ganeshashokmane95@gmail.com</a>
+        <a class="contact-tile reveal delay-1" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/ganesh-ashok-mane/">LinkedIn</a>
+        <a class="contact-tile reveal delay-2" target="_blank" rel="noopener noreferrer" href="https://github.com/myprojects957">GitHub</a>
+      </div>
+
+      <form id="contact-form" class="contact-form reveal mt-8" novalidate>
+        <div class="form-grid">
+          <label class="form-field"><span>Name</span><input type="text" name="name" required placeholder="Your name" /></label>
+          <label class="form-field"><span>Email</span><input type="email" name="email" required placeholder="you@example.com" /></label>
+        </div>
+        <label class="form-field mt-4"><span>Message</span><textarea name="message" rows="5" required placeholder="Tell me about your project or opportunity"></textarea></label>
+        <div class="mt-5 flex items-center gap-3 flex-wrap">
+          <button class="btn-primary" type="submit">Send Message</button>
+          <span id="form-status" class="text-sm text-slate-300"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800 py-8 px-4">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 text-sm text-slate-400">
+      <p>Copyright <span id="year"></span> Ganesh Mane</p>
+      <div class="flex gap-4 font-semibold">
+        <a href="https://github.com/myprojects957" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ganesh-ashok-mane/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">Top</button>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/animations.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
